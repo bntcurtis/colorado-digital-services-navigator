@@ -1,6 +1,6 @@
 {
-  "version": "8.1.5",
-  "lastUpdated": "2026-08-03",
+  "version": "8.1.6",
+  "lastUpdated": "2026-12-07",
   "serviceCount": 230,
   "languages": [
     "en",
@@ -2051,7 +2051,7 @@
         "en": "Learn about the Women, Infants, and Children (WIC) program, including eligibility requirements and available benefits.",
         "es": "Aprenda sobre el programa de Mujeres, Infantes y Niños (WIC), incluyendo requisitos de elegibilidad y beneficios disponibles."
       },
-      "url": "https://www.coloradowic.gov/homepage",
+      "url": "https://www.coloradowic.gov/",
       "department": {
         "en": "Department of Public Health & Environment",
         "es": "Departamento de Salud Pública y Medio Ambiente"
@@ -4132,7 +4132,7 @@
         "en": "Submit requests for public records from Colorado state agencies under the Colorado Open Records Act (CORA).",
         "es": "Envíe solicitudes de registros públicos de agencias estatales de Colorado bajo la Ley de Registros Abiertos de Colorado (CORA)."
       },
-      "url": "https://oit.colorado.gov/about-us/news/cora-colorado-open-records-requests",
+      "url": "https://oit.colorado.gov/home/cora-colorado-open-records-requests",
       "department": {
         "en": "Office of Information Technology",
         "es": "Oficina de Tecnología de la Información"
